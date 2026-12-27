@@ -40,7 +40,11 @@ students organise homework, manage study schedules and prepare for exams.
 
 **Technologies:** React • JavaScript • Supabase
 
+**Version:** v0.1.0
+
 [🌐 Launch Study Companion](https://egranix-study-companion.vercel.app)
+
+*The source code is maintained in a private repository.*
 
 ---
 
@@ -53,9 +57,11 @@ sound effects and a personalised startup sequence.
 
 **Technologies:** Electron • JavaScript • HTML • CSS
 
-**Current version:** v1.0.1
+**Version:** v1.0.1
 
-*The application is currently maintained in a private repository.*
+[🎬 Explore Boot System Demo](https://egranix.com/#projects)
+
+*The source code is maintained in a private repository.*
 
 ---
 
@@ -67,6 +73,8 @@ and future developments.
 **Technologies:** React • JavaScript • CSS
 
 [🌐 Visit Egranix Studio](https://egranix.com)
+
+[💻 View Website Source Code](https://github.com/egranix-studio/egranix-studio)
 
 ---
 
@@ -99,13 +107,7 @@ building software for a growing digital world.
 
 ---
 
-<div align="center">
-
-### EGRANIX STUDIO
-
-**Creating Ideas. Building Possibilities.**
-
-[🌐 Visit Our Website](https://egranix.com)
+<div 🌐 Visit Our Website](https://egranix.com)
 
 © 2026 Egranix Studio
 
